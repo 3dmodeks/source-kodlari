@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "note": "MODEKS TTS ses okuma sözlüğü",
+  "rules": [
+    {
+      "find": "CNC",
+      "speak": "siensi",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "CNC",
+      "speak": "siiennsi",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "C-N-C",
+      "speak": "si en si",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "m²",
+      "speak": "metre kare",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "m2",
+      "speak": "metre kare",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "m²/saat",
+      "speak": "metre kare saat",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "m2/saat",
+      "speak": "metre kare saat",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "SQL Server",
+      "speak": "es kü el server",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "SQL",
+      "speak": "es kü el",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "ODBC",
+      "speak": "o di bi si",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "PDF",
+      "speak": "pi di ef",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "QR",
+      "speak": "kü ar",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "API",
+      "speak": "ey pi ay",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "TTS",
+      "speak": "ti ti es",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "STT",
+      "speak": "es ti ti",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "RDP",
+      "speak": "ar di pi",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "EXE",
+      "speak": "egze",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "CSV",
+      "speak": "si es vi",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "DB",
+      "speak": "veri tabanı",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "FB",
+      "speak": "Firebird",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "PC",
+      "speak": "pi si",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "USB",
+      "speak": "yu es bi",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "GB",
+      "speak": "gigabayt",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "MB",
+      "speak": "megabayt",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "ID",
+      "speak": "kimlik",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "NO",
+      "speak": "numara",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "SN",
+      "speak": "sıra numarası",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "MDS",
+      "speak": "em de es",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "CRM",
+      "speak": "si ar em",
+      "enabled": true,
+      "regex": false
+    },
+    {
+      "find": "m",
+      "speak": "metre kare",
+      "enabled": true,
+      "regex": false
+    }
+  ]
+}
